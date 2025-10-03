@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            pop and join method
+        </title>
+    </head>
+    <body>
+        <p id="demo"></p>
+        <p id="demo1"></p>
+        <p id="demo2"></p>
+        <script>
+            var vege =["carrot","beans","tomato"];
+            document.getElementById("demo").innerHTML=vege.join("*");
+            document.getElementById("demo1").innerHTML=vege;
+            vege.pop();
+            document.getElementById("demo2").innerHTML=vege;
+        </script>
+    </body>
+</html>
